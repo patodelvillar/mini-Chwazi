@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta
+      name="description"
+      content="Clon de Pick One: toca para crear participantes y deja que la app elija uno al azar."
+    />
+    <title>Pick One</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" aria-label="Pick One">
+      <header class="topbar">
+        <button class="icon-button" id="resetButton" type="button" aria-label="Reiniciar">
+          <span aria-hidden="true">↺</span>
+        </button>
+        <div class="brand" aria-label="pick one">
+          <span style="--tone: var(--red)">p</span><span style="--tone: var(--blue)">i</span
+          ><span style="--tone: var(--green)">c</span><span style="--tone: var(--amber)">k</span
+          ><span class="gap"></span><span style="--tone: var(--violet)">o</span
+          ><span style="--tone: var(--pink)">n</span><span>e</span>
+        </div>
+        <button class="icon-button" id="soundButton" type="button" aria-label="Sonido">
+          <span aria-hidden="true">♪</span>
+        </button>
+      </header>
+
+      <section class="stage" id="stage" aria-label="Área de selección">
+        <div class="empty-state" id="emptyState" aria-hidden="true">
+          <div class="gesture-mark">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <p>Toca para sumar</p>
+        </div>
+      </section>
+
+      <footer class="dock" aria-label="Controles">
+        <div class="counter">
+          <strong id="countLabel">0</strong>
+          <span>participantes</span>
+        </div>
+        <button class="pick-button" id="pickButton" type="button" disabled>
+          Elegir
+        </button>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
